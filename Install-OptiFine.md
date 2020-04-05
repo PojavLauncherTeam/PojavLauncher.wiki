@@ -5,7 +5,7 @@
 Before doing steps below, make sure you have installed the latest preview for the feature working properly.
 
 ### Step-by-step
-- Download OptiFine Installer at [OptiFine.net/downloads](https://optifine.net/download).
+- Download OptiFine Installer at [OptiFine.net/downloads](https://optifine.net/downloads).
 - Create [/sdcard/games/minecraft/launcher_profiles.json](https://github.com/khanhduytran0/PojavLauncher/blob/master/launcher_profiles.json).
 - Open PojavLauncher, select account.
 - Press **Options** button at the bottom left side.
