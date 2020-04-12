@@ -4,4 +4,4 @@ PojavLauncher, a next Minecraft Java Launcher for Android support Android 7.0+ a
 
 ### Thanks to:
 - @zhuowei for Boardwalk original code.
-- @artdeel for suggestion many ideas.
+- @artdeel
