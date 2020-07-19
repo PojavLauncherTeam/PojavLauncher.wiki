@@ -2,7 +2,7 @@
 
 ⚠ OptiFine might not works on some device and cause error.
 
-Before doing steps below, make sure you have installed the latest preview for the feature working properly.
+Before doing steps below, make sure you have installed the latest v2 release for the feature working properly.
 
 ### Step-by-step
 - Download OptiFine Installer at [OptiFine.net/downloads](https://optifine.net/downloads).
