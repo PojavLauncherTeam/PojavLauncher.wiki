@@ -1,7 +1,7 @@
 ## Testing V3
 V3 is now ready for testing! You need some components to get 1.16.2 start
 ### Preparing
-- Download [Java Runtime jre9.tar.xz](https://drive.google.com/file/d/1qHB3MUWs48SDC25Ae2evZmLFbyfqAiWd/view?usp=drivesdk).
+- Download [Java Runtime jre9.tar.xz](https://github.com/PojavLauncherTeam/PojavLauncher/releases/download/v3.2.0-testing/jre9-arm32-20200919.tar.xz).
 - Download [LWJGL3.zip](https://cdn.discordapp.com/attachments/724164160761626624/753919696075751465/lwjgl3.zip), then extract to `/sdcard/games/.minecraft/lwjgl3` directory.
 ### Setup and launch
 - Download and install working [PojavLauncher v3](https://github.com/PojavLauncherTeam/PojavLauncher/releases/tag/v3.2.0-testing2).
