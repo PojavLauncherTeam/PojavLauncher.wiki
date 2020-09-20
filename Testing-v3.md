@@ -8,5 +8,9 @@ V3 is now ready for testing! You need some components to get 1.16.2 start
 - Open PojavLauncher, for the first time, it will require to install Java Runtime, select the downloaded one.
 - Select Minecraft 1.13 or higher then launch!
 
-### About the new pack
-Basic mouse events may work now.
+### Limitations
+- Audio (OpenAL) is broken.
+- Minecraft 1.12 and below is not supported yet.
+- Mouse input is still buggy.
+- Startup time might be long, up to 5 minutes for 1.16.2.
+- More...
