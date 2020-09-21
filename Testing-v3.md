@@ -1,5 +1,5 @@
 ## Testing V3
-V3 is now ready for testing! You need some components to get 1.16.2 start
+V3 is now ready for testing! You need some components to get 1.13+ including 1.16.3 start
 ### Preparing
 - Check your device architecture is ARMv7 (aarch32) or ARM64 (aarch64) to select correct Java Runtime.
 - Download Java Runtime: [for ARMv7 (aarch32)](https://github.com/PojavLauncherTeam/PojavLauncher/releases/download/v3.2.0-testing/jre9-arm32-20200919.tar.xz), [for ARM64 (aarch64)](https://github.com/PojavLauncherTeam/PojavLauncher/releases/download/v3.2.0-testing3/jre9-aarch64-20200920.tar.xz).
