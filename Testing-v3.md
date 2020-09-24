@@ -16,7 +16,7 @@ V3 is now ready for testing! You need some components to get 1.13+ including 1.1
 ### Limitations
 - Playing use version with ARM64 (aarch64) will cause a crash `glCheckFramebufferStatus returned unknown status: 0`
 - Java Runtime for x86 64-bit is not available yet.
-- Audio (OpenAL) may be broken in some devices.
+- ~~Audio (OpenAL) may be broken in some devices.~~ works fine now
 - Minecraft 1.12 and below is not supported yet.
 - Mouse input is currently buggy in-game.
 - Startup time might be long, up to 5 minutes for 1.16.2.
