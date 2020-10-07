@@ -7,7 +7,7 @@ V3 is now ready for testing! You need some components to get Minecraft start.
 ### Preparing
 - Check your device architecture is ARMv7 (arm/aarch32), ARM64 (aarch64), x86 (i*86) or x86_64 (amd64) to select correct Java Runtime.
 - Download Java Runtime: [for ARMv7 (aarch32)](https://github.com/PojavLauncherTeam/PojavLauncher/releases/download/v3.2.0-testing6/jre9-arm-20200929.tar.xz), [for ARM64 (aarch64)](https://github.com/PojavLauncherTeam/PojavLauncher/releases/download/v3.2.0-testing6/jre9-arm64-20200929.tar.xz), [for x86](https://github.com/PojavLauncherTeam/PojavLauncher/releases/download/v3.2.0-testing6/jre9-x86-20200929.tar.xz), [for x86_64](https://github.com/PojavLauncherTeam/PojavLauncher/releases/download/v3.2.0-testing6/jre9-x86_64-20200929.tar.xz).
-- Download [lwjgl3-lwjgl2bridge.zip](https://github.com/PojavLauncherTeam/PojavLauncher/releases/download/v3.2.0-testing6/lwjgl3-lwjgl2bridge.zip), then extract to `/sdcard/games/.minecraft/lwjgl3` directory, create if not exists.
+- Download [lwjgl3-lwjgl2bridge.zip](https://github.com/PojavLauncherTeam/PojavLauncher/releases/download/v3.2.0-testing6/lwjgl3-lwjgl2bridge.zip), then extract .jar files inside to `/sdcard/games/.minecraft/lwjgl3` directory, create if not exists.
 
 ### Setup and launch
 - Download and install working [PojavLauncher v3](https://github.com/PojavLauncherTeam/PojavLauncher/releases/tag/v3.2.0-testing6).
