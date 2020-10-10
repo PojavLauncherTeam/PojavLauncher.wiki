@@ -1,5 +1,5 @@
 # Warning
-**This page isn't finished yet, may contains incorrect instruction or dead links. This page will be copied to [Testing v3](https://github.com/PojavLauncherTeam/PojavLauncher/wiki/Testing_v3) page**.
+**This page isn't finished yet, may contains incorrect instruction or dead links. This page will be copied to [Testing v3](https://github.com/PojavLauncherTeam/PojavLauncher/wiki/Testing-v3) page**.
 
 ## Testing V3
 V3 is now ready for testing! You need some components to get Minecraft start.
