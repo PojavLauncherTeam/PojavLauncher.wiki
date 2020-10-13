@@ -17,7 +17,9 @@ V3 is now ready for testing! You need some components to get Minecraft start.
 
 ### Limitations
 - ~~Audio (OpenAL) may be broken in some devices.~~ works fine now.
-- Minecraft 1.6.x and below is not supported yet.
+- Minecraft 1.5.x and below is not supported yet.
+- Minecraft 1.6.x would work but you won't be able to select world or server.
+- Some 1.7 versions would have problems with starting up.
 - ~~Mouse input may be buggy~~ works fine now.
 - Startup time might be long, up to 5 minutes for 1.16.3.
 - More...
