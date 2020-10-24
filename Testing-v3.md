@@ -14,7 +14,7 @@ appear when launch.
 - Remember the architecture name, then download compatible Java Runtime: [for ARMv7 (aarch32)](https://github.com/PojavLauncherTeam/PojavLauncher/releases/download/v3.2.0-testing6/jre9-arm-20200929.tar.xz), [for ARMv8 (arm64/aarch64)](https://github.com/PojavLauncherTeam/PojavLauncher/releases/download/v3.2.0-testing6/jre9-arm64-20200929.tar.xz), [for x86](https://github.com/PojavLauncherTeam/PojavLauncher/releases/download/v3.2.0-testing6/jre9-x86-20200929.tar.xz), [for x86_64](https://github.com/PojavLauncherTeam/PojavLauncher/releases/download/v3.2.0-testing6/jre9-x86_64-20200929.tar.xz).
 - Download [lwjgl3-lwjgl2bridge.zip](https://github.com/PojavLauncherTeam/PojavLauncher/releases/download/v3.2.0-release/lwjgl3-lwjgl2bridge.zip), then **extract** .jar files inside to `/sdcard/games/.minecraft/lwjgl3` directory, (some people just copied the file to lwjgl3 directory, that would not work, `/sdcard` is internal storage of device).
 
-### Setup and launch
+### Launching
 - Launch and play experience will be same as v2.
 
 ### Limitations
