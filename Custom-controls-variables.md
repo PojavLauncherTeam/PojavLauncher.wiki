@@ -25,7 +25,12 @@ For example
 ```
 "dynamicX": "${screen_width} - ${width} * 2 + ${margin}"
 ```
-Will be converted into
+With these given properties:
+- Screen width: 1280
+- Button width: 100
+- Margin: 2dp, convert into pixels -> 4dp
+
+It will be converted into
 ```
 "dynamicX": "1280 - 100 * 2 + 4"
 ```
