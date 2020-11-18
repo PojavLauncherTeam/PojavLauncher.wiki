@@ -34,8 +34,8 @@ It will be converted into
 ```
 "dynamicX": "1280 - 100 * 2 + 4"
 ```
-Then, the `x` field (stored in the memory when paste a control json) is being calculated from `dynamicX` use exp4j.
+Then, the `x` field (stored in the memory when paste a control json) is being calculated from `dynamicX` use [exp4j](https://lallafa.objecthunter.net/exp4j).
 ```
 ControlData controlData = ...
-controlData.x = new ExpressionBuilder(controlData.dynamicX)...;
+controlData.x = new ExpressionBuilder(controlData.dynamicX).build().evaluate();
 ```
