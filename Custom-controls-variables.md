@@ -28,7 +28,7 @@ For example
 With these given properties:
 - Screen width: 1280
 - Button width: 100
-- Margin: 2dp, convert into pixels -> 4dp
+- Margin: 2dp, convert into pixels unit: 4px
 
 It will be converted into
 ```
