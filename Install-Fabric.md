@@ -33,5 +33,5 @@ S/jrelog  (20248): Creating profile
 S/jrelog  (20248): 
 Java Exit code: 0
 ```
-- Back to version selector, swipe all the way down to the botton, and Fabric will be there.
+- Back to version selector, swipe all the way down to the bottom, and Fabric will be there.
 - Select and try launch.
