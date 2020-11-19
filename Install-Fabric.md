@@ -19,6 +19,19 @@ Where:
 + `/path/to/fabric-installer.jar`: absolute path to Fabric installer jar file.
 + `[minecraft version]`: understand it, example: 1.16.4.
 
-- Run it, then it will show `exited with code 0`, check /sdcard/games/.minecraft/latestlog.txt if it contains `install successful`, go next.
+- Run it, then it will show `exited with code 0`, check /sdcard/games/.minecraft/latestlog.txt if it contains similar content as below, go next.
+```
+S/jrelog  (20248): Loading Fabric Installer: [Fabric installer version]
+S/jrelog  (20248): 
+S/jrelog  (20248): Using latest loader version
+S/jrelog  (20248): 
+S/jrelog  (20248): Installing [Minecraft version] with fabric [Loader version]
+S/jrelog  (20248): 
+S/jrelog  (20248): Done
+S/jrelog  (20248): 
+S/jrelog  (20248): Creating profile
+S/jrelog  (20248): 
+Java Exit code: 0
+```
 - Back to version selector, swipe all the way down to the botton, and Fabric will be there.
 - Select and try launch.
