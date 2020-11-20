@@ -11,6 +11,8 @@ Fabric is working since commit [`a33dcfa`](https://github.com/PojavLauncherTeam/
 - Dwnload Fabric installer [here](https://fabricmc.net/use) then pick `Download universal .jar`.
 - Update to the Fabric working dev build: [here](https://github.com/PojavLauncherTeam/PojavLauncher/suites/1507701199/artifacts/26428494).
 - Update to the GLFW that compatible with the dev build as above: [here](https://github.com/PojavLauncherTeam/lwjgl3-glfw-java/suites/1507790869/artifacts/26430626). Extract and copy `lwjgl-glfw-classes.jar` to `/sdcard/games/.minecraft/lwjgl3` (where LWJGL3 is installed) and overwrite existing GLFW.
+
+### Install and launch
 - Now, open the launcher, navigate to Options -> Launch mod installer (with custom arguments)
 - Paste to the arguments as follow
 ```
@@ -23,15 +25,10 @@ Where:
 - Run it, then it will show `exited with code 0`, check /sdcard/games/.minecraft/latestlog.txt if it contains similar content as below, go next.
 ```
 S/jrelog  (20248): Loading Fabric Installer: [Fabric installer version]
-S/jrelog  (20248): 
 S/jrelog  (20248): Using latest loader version
-S/jrelog  (20248): 
 S/jrelog  (20248): Installing [Minecraft version] with fabric [Loader version]
-S/jrelog  (20248): 
 S/jrelog  (20248): Done
-S/jrelog  (20248): 
 S/jrelog  (20248): Creating profile
-S/jrelog  (20248): 
 Java Exit code: 0
 ```
 - Back to version selector, swipe all the way down to the bottom, and Fabric will be there.
