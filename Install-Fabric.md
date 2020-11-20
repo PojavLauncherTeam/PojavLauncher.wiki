@@ -8,6 +8,7 @@ Fabric is working since commit [`a33dcfa`](https://github.com/PojavLauncherTeam/
 - You need a GitHub account to download dev builds, otherwise it will become error 404.
 
 ### Preparing and setup
+- Dwnload Fabric installer [here](https://fabricmc.net/use) then pick `Download universal .jar`.
 - Update to the Fabric working dev build: [here](https://github.com/PojavLauncherTeam/PojavLauncher/suites/1507701199/artifacts/26428494).
 - Update to the GLFW that compatible with the dev build as above: [here](https://github.com/PojavLauncherTeam/lwjgl3-glfw-java/suites/1507790869/artifacts/26430626). Extract and copy `lwjgl-glfw-classes.jar` to `/sdcard/games/.minecraft/lwjgl3` (where LWJGL3 is installed) and overwrite existing GLFW.
 - Now, open the launcher, navigate to Options -> Launch mod installer (with custom arguments)
