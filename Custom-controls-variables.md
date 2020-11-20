@@ -1,5 +1,3 @@
-**Warning**: this page is incomplete, variables may be incorrect and may be changed in the future.
-
 ## Custom controls variables
 ### Available variables
 #### Screen size variables
