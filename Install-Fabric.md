@@ -9,20 +9,12 @@ Fabric is working since commit [`a33dcfa`](https://github.com/PojavLauncherTeam/
 
 ### Preparing and setup
 - Download Fabric installer [here](https://fabricmc.net/use) then pick `Download universal .jar`.
-- Update to the Fabric working dev build: [here](https://github.com/PojavLauncherTeam/PojavLauncher/suites/1507701199/artifacts/26428494).
-- Update to the GLFW that compatible with the dev build as above: [here](https://github.com/PojavLauncherTeam/lwjgl3-glfw-java/suites/1507790869/artifacts/26430626). Extract and copy `lwjgl-glfw-classes.jar` to `/sdcard/games/.minecraft/lwjgl3` (where LWJGL3 is installed) and overwrite existing GLFW.
+- Update to the Fabric working dev build: [here](https://github.com/PojavLauncherTeam/PojavLauncher/suites/1576829137/artifacts/28490907).
 
 ### Install and launch
-- Now, open the launcher, navigate to Options -> Launch mod installer (with custom arguments)
-- Paste to the arguments as follow
-```
--jar /path/to/fabric-installer.jar client -dir . -mcversion [minecraft version]
-```
-Where:
-+ `/path/to/fabric-installer.jar`: absolute path to Fabric installer jar file.
-+ `[minecraft version]`: understand it, example: 1.16.4.
-
-- Run it, then it will show `exited with code 0`, check /sdcard/games/.minecraft/latestlog.txt if it contains similar content as below, go next.
+- Now, open the launcher, navigate to Options -> Launch mod installer.
+- Pick the downloaded Fabric Installer.
+- Enter Minecraft version, press OK, then it will show `exited with code 0`, check /sdcard/games/.minecraft/latestlog.txt if it contains similar content as below, go next.
 ```
 S/jrelog  (20248): Loading Fabric Installer: [Fabric installer version]
 S/jrelog  (20248): Using latest loader version
