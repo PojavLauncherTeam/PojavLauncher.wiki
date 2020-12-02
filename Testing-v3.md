@@ -5,7 +5,7 @@ V3 is released! You need some components to get Minecraft start.
 - Since v3.3, components are packed inside APK, just plug-and-play.
 - Enable hidden folders in your file manager before go to setup.
 - Links are embedded on the light blue text.
-- Only select x86/64 Java Runtime if your device use Intel or AMD CPU.
+- Only select x86 or amd64 Java Runtime if your device uses Intel or AMD CPU.
 - **Some** 64-bit devices still run on 32-bit mode (except devices with higher than 4GB RAM). So only use JRE architecture that is provided in JRE installer prompt, otherwise a dialog about incompatible architecture will 
 appear when launch.
 
