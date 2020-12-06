@@ -16,3 +16,7 @@ Forge up to 1.13.2 is working correctly since commit [`a33dcfa`](https://github.
 - Select and try launch. For the first time, Forge will be crashed.
 - Edit `/sdcard/games/.minecraft/config/splash.properties`, find for `enabled=true` change `true` to `false`.
 - Finally, launch again.
+
+### Known issues
+- Some Forge versions (1.7.10) could not be launch, but install copy from PC could fix.
+- Window size is incorrect leads to wrong mouse position. Use [this build](https://github.com/PojavLauncherTeam/PojavLauncher/actions/runs/404004054) to fix.
