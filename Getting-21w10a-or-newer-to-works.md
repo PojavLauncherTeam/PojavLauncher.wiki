@@ -15,10 +15,6 @@
 ```
 resourcePacks: ["21w10aFix"]
 ```
-- (Create) and modify `PojavLauncher/custom_env.txt`, add:
-```
-LIBGL_GLSLES=300
-```
 
 ### Current status (not yet tested with new method)
 - Adreno GPUs has problem.
