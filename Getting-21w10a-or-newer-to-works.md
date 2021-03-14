@@ -15,7 +15,13 @@ resourcePacks: ["21w10aFix"]
 ```
 - (Create) and modify `PojavLauncher/custom_env.txt`, add:
 ```
-resourcePacks: ["21w10aFix"]
+LIBGL_NOINTOVLHACK=1
 ```
+(This step will be removed later!)
 
 ### Current status
+- UI is buggy, as of several shaders compilation failed.
+![img](https://media.discordapp.net/attachments/724164160761626624/820502470572376124/Screenshot_20210314-104056.png)
+![img](https://media.discordapp.net/attachments/724164160761626624/820502470916177920/Screenshot_20210314-104046.png)
+
+- Crashes when `Joining world`.
