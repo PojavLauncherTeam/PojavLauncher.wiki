@@ -21,6 +21,7 @@ LIBGL_GLSLES=300
 ```
 
 ### Current status (not yet tested with new method)
+- Adreno GPU has problem.
 - UI is buggy, as of several shaders compilation failed.
 ![img](https://media.discordapp.net/attachments/724164160761626624/820502470572376124/Screenshot_20210314-104056.png)
 ![img](https://media.discordapp.net/attachments/724164160761626624/820502470916177920/Screenshot_20210314-104046.png)
